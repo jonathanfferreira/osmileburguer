@@ -1,5 +1,11 @@
 # O Smile Burger — V2
 
+**English overview:** AI-assisted development of an interactive restaurant website, with static HTML generation, responsive images, accessible interactive controls, and links to the official ordering system. Built with HTML, CSS, JavaScript and Node.js build scripts.
+
+[Live website](https://osmileburguer.vercel.app/) · [Project portfolio](https://github.com/jonathanfferreira/jonathanfferreira/blob/main/PROJECTS.md)
+
+## Documentação em português
+
 Website estático em HTML, CSS e JavaScript para O Smile Burger, Joinville/SC.
 
 ## Desenvolvimento
